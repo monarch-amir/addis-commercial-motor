@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Addis Commercial Motors — Heavy Trucks &amp; Construction Machinery</title>
+  <meta name="description" content="Authorized commercial fleet and heavy equipment dealership offering Sinotruk HOWO dump trucks, XCMG wheel loaders, DEVELON excavators, genuine OEM parts, and certified workshop services." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN for utility classes -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+            sans: ['Public Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              700: '#b91c1c',
+              800: '#991b1b',
+              900: '#7f1d1d',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased selection:bg-red-700 selection:text-white">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
+      <a href="#top" class="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0">
+        Addis Commercial Motors
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#fleet" class="hover:text-slate-900 transition-colors">Fleet</a>
+        <a href="#brands" class="hover:text-slate-900 transition-colors">Brands</a>
+        <a href="#services" class="hover:text-slate-900 transition-colors">Services</a>
+        <a href="#parts" class="hover:text-slate-900 transition-colors">Parts</a>
+        <a href="#branches" class="hover:text-slate-900 transition-colors">Branches</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-medium text-white bg-red-700 hover:bg-red-800 rounded-md transition-colors">
+          Request Quote
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-slate-700 hover:bg-slate-100">
+          <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          <svg id="closeIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2">
+      <a href="#fleet" class="mobile-nav-link block px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 rounded-md">Fleet</a>
+      <a href="#brands" class="mobile-nav-link block px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 rounded-md">Brands</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 rounded-md">Services</a>
+      <a href="#parts" class="mobile-nav-link block px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 rounded-md">Parts</a>
+      <a href="#branches" class="mobile-nav-link block px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 rounded-md">Branches</a>
+      <a href="#contact" class="mobile-nav-link block text-center mt-3 py-2.5 px-4 text-sm font-medium text-white bg-red-700 hover:bg-red-800 rounded-md">Request Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO CAROUSEL ================= -->
+    <section id="top" class="bg-slate-50 border-b border-slate-200">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          
+          <!-- Slide Copy -->
+          <div class="lg:col-span-5 flex flex-col justify-between py-2">
+            <div>
+              <p id="heroBrandLine" class="text-xs font-semibold tracking-wide text-red-700 mb-3"></p>
+              <h1 id="heroHeadline" class="font-display font-bold text-slate-900 tracking-tight leading-[1.08] mb-5 text-3xl sm:text-4xl lg:text-5xl"></h1>
+              <p id="heroDesc" class="text-base text-slate-600 leading-relaxed max-w-[52ch] mb-8"></p>
+
+              <div class="flex flex-wrap items-center gap-4">
+                <a href="#fleet" class="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium text-white bg-red-700 hover:bg-red-800 rounded-md transition-colors">
+                  <span>Browse Yard Inventory</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+                <button id="heroSpecBtn" type="button" class="inline-flex items-center justify-center px-5 py-3 text-sm font-medium text-slate-800 bg-white border border-slate-300 hover:border-slate-400 hover:bg-slate-50 rounded-md transition-colors">
+                  View Featured Specs
+                </button>
+              </div>
+            </div>
+
+            <!-- Slide Switchers -->
+            <div class="mt-10 pt-6 border-t border-slate-200 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-2" id="heroDots"></div>
+              <div class="flex items-center gap-2">
+                <button id="heroPrevBtn" aria-label="Previous slide" class="w-10 h-10 inline-flex items-center justify-center rounded-md border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                </button>
+                <button id="heroNextBtn" aria-label="Next slide" class="w-10 h-10 inline-flex items-center justify-center rounded-md border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide Image Container -->
+          <div class="lg:col-span-7">
+            <div class="relative w-full aspect-[16/10] lg:aspect-auto lg:h-full lg:min-h-[460px] rounded-lg overflow-hidden border border-slate-200 bg-slate-900">
+              <img id="heroImage" src="" alt="" class="w-full h-full object-cover transition-opacity duration-300" />
+              <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-950/80 via-slate-950/35 to-transparent pointer-events-none"></div>
+              <div class="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex items-end justify-between gap-4 text-white">
+                <p class="text-xs font-medium text-slate-200">Addis Ababa Main Yard · Direct Inspection Available</p>
+                <button id="heroOverlaySpecBtn" class="text-xs font-medium text-white underline underline-offset-4 hover:text-slate-200">Inspect Model Sheet</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4-Column Metrics Banner -->
+        <div class="mt-10 pt-8 border-t border-slate-200 grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <div>
+            <span class="font-mono text-2xl sm:text-3xl font-semibold text-slate-900">93</span>
+            <p class="mt-1 text-sm text-slate-600">Units In Yard Stock</p>
+          </div>
+          <div>
+            <span class="font-mono text-2xl sm:text-3xl font-semibold text-slate-900">3</span>
+            <p class="mt-1 text-sm text-slate-600">Global OEM Brands</p>
+          </div>
+          <div>
+            <span class="font-mono text-2xl sm:text-3xl font-semibold text-slate-900">14,500+</span>
+            <p class="mt-1 text-sm text-slate-600">Genuine Spare Part SKUs</p>
+          </div>
+          <div>
+            <span class="font-mono text-2xl sm:text-3xl font-semibold text-slate-900">6</span>
+            <p class="mt-1 text-sm text-slate-600">Regional Service Branches</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= BRANDS OVERVIEW ================= -->
+    <section id="brands" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="text-xs font-semibold text-red-700 mb-2">Authorized OEM Partnerships</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Commercial Trucks &amp; Earthmoving Brands</h2>
+          </div>
+          <p class="text-sm text-slate-600 max-w-md leading-relaxed">
+            Direct factory allocations across three industrial manufacturers, supported by dedicated workshop bays and genuine spare parts distribution.
+          </p>
+        </div>
+
+        <div id="brandsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ================= FLEET CATALOG ================= -->
+    <section id="fleet" class="py-16 lg:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header & Search -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <p class="text-xs font-semibold text-red-700 mb-2">Live Yard Stock &amp; Equipment Catalog</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Commercial Vehicles &amp; Heavy Machinery</h2>
+          </div>
+          <div class="relative w-full lg:w-80">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            <input id="searchInput" type="search" placeholder="Search model, code, or brand..." class="w-full pl-10 pr-4 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-md text-slate-900 placeholder:text-slate-400 focus:outline-none focus:bg-white focus:border-slate-900 transition-colors" />
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 mb-8 border-b border-slate-200">
+          <!-- Category Pills -->
+          <div id="categoryFilters" class="flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg"></div>
+          <!-- Brand Buttons -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs text-slate-500 mr-1 flex items-center gap-1">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+              Brand:
+            </span>
+            <div id="brandFilters" class="flex flex-wrap items-center gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- Inventory Grid -->
+        <div id="inventoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"></div>
+
+        <!-- Empty State -->
+        <div id="inventoryEmptyState" class="hidden py-16 px-6 text-center bg-slate-50 border border-slate-200 rounded-lg">
+          <p class="font-display text-lg font-semibold text-slate-900 mb-2">No matching vehicles or machines in current filter</p>
+          <p class="text-sm text-slate-600 mb-6">Try clearing your search query or switching back to all stocked brands.</p>
+          <button id="resetFiltersBtn" type="button" class="px-4 py-2 text-sm font-medium text-white bg-slate-900 hover:bg-slate-800 rounded-md transition-colors">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AFTER-SALES SERVICES ================= -->
+    <section id="services" class="py-16 lg:py-24 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 mb-12">
+          <div class="lg:col-span-5">
+            <p class="text-xs font-semibold text-red-700 mb-2">After-Sales &amp; Workshop Engineering</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight mb-4">Full-Lifecycle Maintenance From Yard Handover to Overhaul</h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
+              Modeled on proven commercial fleet support standards, our technical divisions keep mining tippers, wheel loaders, and excavators running at peak availability.
+            </p>
+            <a href="#contact" data-subject="Workshop Maintenance / PDI Service Booking" class="prefill-quote-link inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-slate-900 hover:bg-slate-800 rounded-md transition-colors">
+              <span>Schedule Workshop Bay</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+          </div>
+
+          <div id="servicesContainer" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GENUINE SPARE PARTS ================= -->
+    <section id="parts" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <p class="text-xs font-semibold text-red-700 mb-2">Genuine OEM Parts Warehouse</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Factory-Verified Spare Parts Inventory</h2>
+          </div>
+          <div id="partBrandFilters" class="flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg"></div>
+        </div>
+
+        <div class="border border-slate-200 rounded-lg overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-500">
+                  <th class="py-3.5 px-5">OEM Brand</th>
+                  <th class="py-3.5 px-5">Part Description</th>
+                  <th class="py-3.5 px-5">Part Number</th>
+                  <th class="py-3.5 px-5">Compatibility</th>
+                  <th class="py-3.5 px-5">Warehouse Availability</th>
+                  <th class="py-3.5 px-5 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="partsTableBody" class="divide-y divide-slate-200 text-sm"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BRANCHES & PROFORMA QUOTE DESK ================= -->
+    <section id="branches" class="py-16 lg:py-24 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          
+          <!-- Branch Network -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="text-xs font-semibold text-red-700 mb-2">Nationwide Sales &amp; Support Network</p>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight mb-3">Six Regional Branches Across Major Corridors</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Inspect yard stock in Addis Ababa or coordinate parts delivery and periodic maintenance through our regional workshops.
+              </p>
+            </div>
+
+            <!-- Branch Tabs -->
+            <div id="branchTabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-2"></div>
+
+            <!-- Active Branch Card -->
+            <div class="bg-white border border-slate-200 rounded-lg p-6 space-y-4">
+              <div>
+                <p id="branchRole" class="text-xs font-semibold text-red-700 mb-1"></p>
+                <h3 id="branchCity" class="font-display text-lg font-bold text-slate-900"></h3>
+              </div>
+              <dl class="space-y-3 text-sm text-slate-600 pt-3 border-t border-slate-100">
+                <div class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-slate-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                  <span id="branchAddress"></span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-slate-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                  <span id="branchPhone" class="font-mono text-xs sm:text-sm text-slate-800"></span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-slate-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                  <span id="branchHours"></span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-slate-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                  <span id="branchBays" class="font-mono text-xs sm:text-sm text-slate-800"></span>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <!-- Quote Form -->
+          <div id="contact" class="lg:col-span-7 bg-white border border-slate-200 rounded-lg p-6 sm:p-8">
+            <div class="mb-6 pb-5 border-b border-slate-200">
+              <p class="text-xs font-semibold text-red-700 mb-1">Direct Fleet Sales &amp; Proforma Invoice Desk</p>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">Request Proforma Quote or Yard Inspection</h3>
+            </div>
+
+            <!-- Submission Success View -->
+            <div id="formSuccessView" class="hidden py-6 space-y-5">
+              <div class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-emerald-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <div>
+                  <p class="font-display text-lg font-bold text-slate-900">Inquiry Confirmed — Reference #<span id="successRefNumber"></span></p>
+                  <p class="text-sm text-slate-600 mt-1 leading-relaxed" id="successSummaryMessage"></p>
+                </div>
+              </div>
+              <div id="successDetailsBox" class="bg-slate-50 border border-slate-200 rounded-md p-4 text-xs font-mono text-slate-700 space-y-1.5"></div>
+              <button id="resetFormBtn" type="button" class="px-4 py-2 text-sm font-medium text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-md transition-colors">Submit Another Inquiry</button>
+            </div>
+
+            <!-- Actual Form -->
+            <form id="quoteForm" novalidate class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fullName" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                  <input id="fullName" name="fullName" type="text" placeholder="Abebe Bikila" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900" />
+                  <p id="errFullName" class="hidden mt-1 text-xs text-red-700">Please enter your full name.</p>
+                </div>
+                <div>
+                  <label for="companyName" class="block text-xs font-semibold text-slate-700 mb-1.5">Company / Contractor Name</label>
+                  <input id="companyName" name="companyName" type="text" placeholder="Rift Civil Construction PLC" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone Number *</label>
+                  <input id="phone" name="phone" type="tel" placeholder="+251 91 123 4567" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900" />
+                  <p id="errPhone" class="hidden mt-1 text-xs text-red-700">Enter a valid telephone number (e.g. +251 91 123 4567).</p>
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
+                  <input id="email" name="email" type="email" placeholder="procurement@company.com" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900" />
+                  <p id="errEmail" class="hidden mt-1 text-xs text-red-700">Enter a valid email address.</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="sm:col-span-2">
+                  <label for="modelInterest" class="block text-xs font-semibold text-slate-700 mb-1.5">Vehicle, Equipment, or Service Inquiry</label>
+                  <input id="modelInterest" name="modelInterest" type="text" list="fleetModelsDatalist" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900" />
+                  <datalist id="fleetModelsDatalist"></datalist>
+                </div>
+                <div>
+                  <label for="quantity" class="block text-xs font-semibold text-slate-700 mb-1.5">Fleet Quantity</label>
+                  <select id="quantity" name="quantity" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900">
+                    <option value="1">1 Unit</option>
+                    <option value="2-5">2 – 5 Units</option>
+                    <option value="6-15">6 – 15 Units</option>
+                    <option value="15+">15+ Bulk Fleet</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="branchCitySelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Branch / Yard</label>
+                <select id="branchCitySelect" name="branchCitySelect" class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900"></select>
+              </div>
+
+              <div>
+                <label for="notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Project Specifications or Delivery Timeline</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Specify bank financing / L/C terms, custom tipper body specs, or preferred yard inspection date..." class="w-full px-3.5 py-2.5 text-sm rounded-md border border-slate-300 bg-white text-slate-900 focus:outline-none focus:border-slate-900 resize-y"></textarea>
+              </div>
+
+              <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+                <p class="text-xs text-slate-500">Same-business-day proforma response from our Addis Ababa fleet desk.</p>
+                <button type="submit" class="px-6 py-3 text-sm font-medium text-white bg-red-700 hover:bg-red-800 rounded-md transition-colors">Submit Proforma Request</button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-950 text-slate-300 py-14">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+        <div class="md:col-span-5 space-y-3">
+          <a href="#top" class="font-display text-lg font-bold tracking-tight text-white inline-block">Addis Commercial Motors</a>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+            Commercial fleet dealership and heavy equipment support center supplying Sinotruk HOWO tippers, XCMG loaders, and DEVELON hydraulic excavators across East Africa.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5 text-sm">
+          <p class="text-xs font-semibold text-white mb-3">Navigation</p>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#fleet" class="hover:text-white transition-colors">Yard Fleet Inventory</a></li>
+            <li><a href="#brands" class="hover:text-white transition-colors">Authorized OEM Brands</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">After-Sales &amp; PDI</a></li>
+            <li><a href="#parts" class="hover:text-white transition-colors">Genuine Spare Parts</a></li>
+            <li><a href="#branches" class="hover:text-white transition-colors">Regional Branches</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5 text-sm">
+          <p class="text-xs font-semibold text-white mb-3">Head Office &amp; Yard</p>
+          <p class="text-slate-400">Bole Sub-City, Ring Road Industrial Corridor, Addis Ababa</p>
+          <p class="font-mono text-xs text-slate-300 tabular-nums">+251 11 661 0000</p>
+          <p class="text-slate-400">fleet@addiscommercialmotors.com</p>
+          <p class="text-xs text-slate-500 pt-1">Mon – Sat · 08:00 – 17:30</p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© <span id="currentYear"></span> Addis Commercial Motors S.C. All rights reserved.</p>
+        <p>Commercial Dealership Showcase · Sinotruk HOWO · XCMG · DEVELON</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= TECHNICAL SPECIFICATION MODAL ================= -->
+  <div id="specModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-xs">
+    <div id="specModalBox" class="w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-white rounded-lg border border-slate-200 shadow-xl">
+      <!-- Modal Header -->
+      <div class="sticky top-0 z-10 bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between gap-4">
+        <div>
+          <p id="modalSubTitle" class="text-xs text-slate-500"></p>
+          <h3 id="modalTitle" class="font-display text-lg sm:text-xl font-bold text-slate-900"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close modal" class="w-10 h-10 inline-flex items-center justify-center rounded-md text-slate-500 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+          <div class="md:col-span-7 aspect-[4/3] rounded-md overflow-hidden border border-slate-200 bg-slate-100">
+            <img id="modalImage" src="" alt="" class="w-full h-full object-cover" />
+          </div>
+          <div class="md:col-span-5 flex flex-col justify-between bg-slate-50 border border-slate-200 rounded-md p-5">
+            <div>
+              <p id="modalAvailability" class="text-xs font-semibold text-red-700 mb-1"></p>
+              <p id="modalYardCount" class="font-mono text-lg font-semibold text-slate-900 mb-3"></p>
+              <p id="modalSummary" class="text-sm text-slate-600 leading-relaxed mb-4"></p>
+            </div>
+            <div class="space-y-2 pt-4 border-t border-slate-200 text-xs text-slate-700">
+              <div class="flex items-center gap-2">
+                <svg class="w-3.5 h-3.5 text-red-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>64-Point Pre-Delivery Inspection Included</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-3.5 h-3.5 text-red-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>12-Month Powertrain Warranty Support</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-3.5 h-3.5 text-red-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>Bank Leasing &amp; L/C Documentation Ready</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display text-sm font-bold text-slate-900 mb-3">Technical Specification Sheet</h4>
+          <div class="border border-slate-200 rounded-md overflow-hidden">
+            <table class="w-full text-sm text-left border-collapse">
+              <tbody id="modalSpecsTableBody" class="divide-y divide-slate-200"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="sticky bottom-0 bg-slate-50 border-t border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+        <span class="text-xs text-slate-600">Available for yard inspection at Bole Ring Road, Addis Ababa</span>
+        <div class="flex items-center gap-3">
+          <button id="modalDismissBtn" type="button" class="px-4 py-2 text-sm font-medium text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 rounded-md transition-colors">Close</button>
+          <button id="modalRequestQuoteBtn" type="button" class="inline-flex items-center gap-2 px-5 py-2 text-sm font-medium text-white bg-red-700 hover:bg-red-800 rounded-md transition-colors">
+            <span>Request Fleet Quote</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
